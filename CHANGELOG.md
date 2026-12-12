@@ -229,3 +229,11 @@
   - certs/AC_VALID_AE.crt
   - certs/Autoridade_Certificadora_PRIMECERT_v2.crt
 
+----
+
+## Update to 20261212
+
+- Added:
+  - certs/AC_SOLUTI_Multipla_v12.crt
+  - certs/Autoridade_Certificadora_IDFEDERAL_v2.crt
+
