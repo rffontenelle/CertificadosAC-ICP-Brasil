@@ -37,6 +37,9 @@ if [ -d certs/ACcompactado ]; then
 fi
 echo 'Done'
 
+echo 'Verify certificates... ' 
+bash verify-certificates.sh certs
+
 echo -n 'Changing file permissions to 644... '
 chmod 644 certs/*
 echo 'Done'
